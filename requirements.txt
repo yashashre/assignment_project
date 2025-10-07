@@ -1,0 +1,7 @@
+ipykernel
+sentence-transformers
+pytesseract
+groq
+chromadb
+PyMuPDF
+pillow

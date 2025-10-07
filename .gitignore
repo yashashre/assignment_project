@@ -2,9 +2,14 @@
 __pycache__/
 *.py[codz]
 *$py.class
+chroma_db/
 
 # C extensions
 *.so
+
+.env
+.idea/
+.ipynb_checkpoints/
 
 # Distribution / packaging
 .Python
